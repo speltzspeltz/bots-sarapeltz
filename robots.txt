@@ -1,4 +1,2 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://bots.sarapeltz.com/sitemap.xml
